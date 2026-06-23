@@ -65,8 +65,4 @@ cd Java-Weather-App
 * Temperature unit conversion (°C / °F)
 
 ## Author
-
 Thanvi Ambala
-
-Bachelor of Science in Computer Science
-Illinois State University
