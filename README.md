@@ -75,6 +75,7 @@ Then open http://localhost:4200
 
 - The current starter app uses the OpenWeather API as the backend provider.
 - The project is intentionally minimal so it can be expanded into the full feature set described in the original README.
+- This starter version includes a working backend endpoint and a basic Angular UI for weather search.
 
 ## Technologies Used
 
